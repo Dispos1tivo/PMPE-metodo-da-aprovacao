@@ -593,6 +593,31 @@
     .fx-p.fx-h{font-size:min(calc(var(--fp)*1px),calc((min(1240px,100vw) - 2*var(--gut) - 40px)*var(--kh)))!important}
   }
   /*fim-titulos-fixos*/
+
+  /*cartao-preco*/
+  .order{border:1px solid rgba(246,193,17,.6);border-radius:24px;background:var(--surface);box-shadow:0 0 0 1px rgba(246,193,17,.12),0 0 80px -14px rgba(246,193,17,.5);overflow:hidden}
+  .order .hazard{display:none}
+  .order .ph{padding:26px 28px 4px;display:grid;gap:6px}
+  .order .ph span{font:700 11px/1.2 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--y-500)}
+  .order .ph b{font:900 clamp(22px,3vw,28px)/1.1 var(--f-display);letter-spacing:-.01em}
+  .order .vlist{padding:8px 28px 0}
+  .order .line{padding:11px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+  .order .line.total{margin:0;padding:14px 0;background:none;border-bottom:0}
+  .order .pbox{display:block;justify-items:normal;text-align:left;padding:22px 28px 28px;border-top:1px solid var(--line-2)}
+  .order .pbox .lead2{display:block;font:700 12px/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--text-3)}
+  .order .pbox .price{display:block;font-size:clamp(46px,13vw,72px);line-height:1;padding-block:8px 4px}
+  .order .pbox .price .rs{margin-right:.14em}
+  .order .pbox .inst{display:block}
+  .order .pbox .pizza{margin:14px 0 0}
+  .order .pbox .btn{margin-top:18px}
+  .order .pbox .payline{margin-top:12px}
+  .order .pbox .seals{justify-content:flex-start;padding-top:18px}
+  .order .pbox .paylogos{margin-top:18px}
+  .order .pbox .paycrop{margin-inline:0}
+  @media (max-width:640px){
+    .order .ph,.order .vlist,.order .pbox{padding-inline:22px}
+  }
+  /*fim-cartao-preco*/
 </style>
 <script>
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
@@ -917,6 +942,7 @@
     <div class="kitgrid rv" id="gridkit"></div>
     <div class="order rv">
       <div class="hazard"></div>
+      <div class="ph"><span>PMPE 2027</span><b>Combo da Aprovação</b></div>
       <div class="vlist">
         <div class="line">5 Apostilas Completas<s>R$ 57,00</s></div>
         <div class="line">5 Simulados AOCP comentados<s>R$ 47,00</s></div>
@@ -928,7 +954,7 @@
       </div>
       <div class="pbox">
         <span class="lead2">Hoje você leva tudo por apenas:</span>
-        <span class="price">R$ 47,00</span>
+        <span class="price"><span class="rs">R$</span>47,00</span>
         <span class="inst">à vista ou 6x de R$ 9,00 no cartão</span>
         <p class="pizza">Menos que uma pizza. Pra concorrer a uma das 1.250 vagas com soldo inicial de R$ 5.617,92,<br class="br-d"> estabilidade e carreira.</p>
         <a class="btn" href="https://pay.cakto.com.br/4dr9ytp_1159283" rel="noopener" data-checkout>Quero garantir meu combo por R$ 47</a>
